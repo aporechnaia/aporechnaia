@@ -32,6 +32,6 @@ I help businesses fix, extend and connect their existing systems — .NET applic
 - Creatio Software Developer — Advanced Level (2026)
 - BPMSoft Developer — Advanced Level (PRO) (2026)
 
-## Contact
+## Let's work together
 
-Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/anastasiia-porechnaia).
+Have a task? [Message me on Upwork](https://www.upwork.com/freelancers/~01f81bf3fb21b07a2b) — I'll reply with a short plan and an estimate.
